@@ -7,7 +7,7 @@
 在终端执行以下命令（需要已安装 [Claude Code](https://claude.ai/code)）：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/liliguo/ian-xiaohei-claude/main/ian-xiaohei.md \
+curl -fsSL https://raw.githubusercontent.com/guolili/ian-xiaohei-claude/main/ian-xiaohei.md \
   -o ~/.claude/commands/ian-xiaohei.md
 ```
 
